@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>MyBot</title>
+<style>
+body { font-family: Arial; background:#111; color:white; }
+#chat { height:400px; overflow-y:auto; border:1px solid #444; padding:10px; }
+input, button { padding:10px; margin-top:5px; width:100%; }
+</style>
+</head>
+<body>
+
+<h2>🤖 MyBot</h2>
+<div id="chat"></div>
+<input id="msg" placeholder="Напиши сообщение...">
+<button onclick="send()">Отправить</button>
+
+<script>
+function send(){
+ let chat = document.getElementById("chat");
+ let msg = document.getElementById("msg").value;
+ if(msg==="") return;
+ chat.innerHTML += "<div>Ты: "+msg+"</div>";
+ chat.innerHTML += "<div>Бот: Привет! Я твой будущий ИИ 🤖</div>";
+ document.getElementById("msg").value="";
+}
+</script>
+
+</body>
+</html>
